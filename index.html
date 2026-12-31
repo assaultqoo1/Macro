@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>全球總體經濟與跨資產戰情室 (Global Macro Command Center)</title>
-<script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=WDjAxIb6qcWpvlKFNbYpNubATINQnh4KMwOrSsOM4PiugaEHLL-D8YhKZJr1YsF5NIp0b6v-xyuwUQ4g4vLpMimVXzI8xg5WVukzYXDMsGqi80UXXDuaV8PWsxNGn7o3o88ZIQOGKuwZsoA7s9brAPY0eKtFUJTDSs0TK5wfPJDFVHAFr05YyHjD3OjZoiDDqnGlztYGuMHJ9nwOlH2nrpWn-vOR3leTbpbZSpeOpQN9JabBh9T1jena7OwORG4CiFZJ_6tT221M35avPWGl751TL78ccjD5mq7wAUVhsXvqEyrrowC8Jh9_7qnTQ51E" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBM1ptWTNaVFZpTm1aa1kyTXdNelkzTURBd05qWXpaVE16T1RRMVkyUXpNakEzWmpVMFpEazNZV0V4TldKbE5HTVNDeElIRU82YnhwT3VFeGdCJmZpbGVuYW1lPWluZGV4Lmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
+<style>
   :root {
     --bg-main: #0b1120;
     --bg-card: #111827;
@@ -342,20 +342,6 @@
   }
   .matrix-table th { background: var(--bg-card-alt); color: var(--text-secondary); }
 
-  /* Firewall Grid */
-  .firewall-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 12px;
-    margin-top: 8px;
-  }
-  .fw-card {
-    background: var(--bg-card-alt);
-    border: 1px solid var(--border-accent);
-    border-radius: 10px;
-    padding: 12px;
-  }
-
   /* Drawer & Modals */
   .overlay {
     display: none;
@@ -441,10 +427,10 @@
 
 <header class="topbar">
   <div class="brand">
-    <div class="brand-badge">MACRO OS v4.4</div>
+    <div class="brand-badge">MACRO OS v4.5</div>
     <div>
       <h1>全球總體經濟與跨資產戰情室</h1>
-      <p id="syncSubtitle">完整收錄第 1–20 堂課 ｜ 含 Swap Lines 與四大劇本配置矩陣</p>
+      <p id="syncSubtitle">完整收錄第 1–20 堂課 ｜ 已直連 Google 試算表雲端 API</p>
     </div>
   </div>
   <div class="toolbar">
@@ -475,8 +461,8 @@
     </div>
     <div class="pill-card">
       <div class="pill-label">美債 10Y / 2Y 殖利率曲線</div>
-      <div class="pill-val" id="pillYield">5.04% / 4.85%</div>
-      <div class="pill-sub" id="pillYieldSub">利差 +0.19%（正斜率，高檔緊縮）</div>
+      <div class="pill-val" id="pillYield">5.07% / 4.85%</div>
+      <div class="pill-sub" id="pillYieldSub">利差 +0.22%（正斜率，高檔緊縮）</div>
     </div>
     <div class="pill-card">
       <div class="pill-label">銅金比景氣溫度計</div>
@@ -484,9 +470,9 @@
       <div class="pill-sub" id="pillCopperGoldSub">銅 $5.95/lb ÷ 金 $3,608/oz × 100</div>
     </div>
     <div class="pill-card">
-      <div class="pill-label">美元淨流動性 / Swap Lines</div>
-      <div class="pill-val" id="pillNetLiq">$5.86 兆 ｜ $1.14 億</div>
-      <div class="pill-sub" id="pillNetLiqSub">WALCL − TGA − RRP ｜ 離岸美元暢通</div>
+      <div class="pill-label">美國真實美元淨流動性</div>
+      <div class="pill-val" id="pillNetLiq">$5.86 兆</div>
+      <div class="pill-sub" id="pillNetLiqSub">WALCL $6.76兆 − TGA $9,003.7億 − RRP $7.3億</div>
     </div>
     <div class="pill-card">
       <div class="pill-label">台灣景氣對策信號與 CPI</div>
@@ -501,7 +487,7 @@
     <button class="tab-btn" data-tab="q1">🏛️ 第 1 季：利率・通膨・GDP（1–6 堂）</button>
     <button class="tab-btn" data-tab="q2">📈 第 2 季：債市・匯率・原物料（7–10 堂）</button>
     <button class="tab-btn" data-tab="q3">💧 第 3 季：信貸・淨流動性・BOP（11–13 堂）</button>
-    <button class="tab-btn" data-tab="q4">🌐 第 4 季：地緣・Swap Lines・配置矩陣（14–20 堂）</button>
+    <button class="tab-btn" data-tab="q4">🌐 第 4 季：地緣・SOFR・套利平倉（14–20 堂）</button>
   </nav>
 
   <!-- TAB 1: OVERVIEW -->
@@ -539,46 +525,46 @@
               <strong>🎯 首選資產配置：</strong><span id="quadAsset" style="color:var(--amber); font-weight:700;">原物料／大宗商品（精煉銅、原油、抗通膨上游龍頭股）</span>
             </div>
             <div style="font-size:12px; color:#cbd5e1;" id="quadNote">
-              <strong>⚠️ 過熱期中後段（第 12 個月）操作心法：</strong> 尚未確認轉入停滯性通膨前不急著全抱現金，建議採「60%–70% 核心抗通膨原物料 ＋ 30%–40% 高流動性短債／貨幣基金」攻守兼備。
+              <strong>⚠️ 過熱期中後段操作心法：</strong> 尚未確認轉入停滯性通膨前不急著全抱現金，建議採「60%–70% 核心抗通膨原物料 ＋ 30%–40% 高流動性短債／貨幣基金」攻守兼備。
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Three Risk Firewalls Panel (Lesson 20) -->
+      <!-- Overheat-to-Stagflation Early Warning Panel -->
       <div class="panel-box">
         <div class="panel-title">
-          <span>🛡️ 第 20 堂：三道總經風控防火牆（即時巡檢）</span>
-          <span class="tag tag-green" id="firewallOverallTag">🟢 0/3 觸發警報（運作安全）</span>
+          <span>🚨 「過熱轉停滯性通膨」三道轉折預警檢核</span>
+          <span class="tag tag-amber">🟡 1/3 早期警戒</span>
         </div>
         <div style="display:flex; flex-direction:column; gap:10px; font-size:13px;">
-          <div style="background:var(--bg-card-alt); padding:10px 12px; border-radius:9px; border-left:3px solid var(--green);" id="fwBox1">
+          <div style="background:var(--bg-card-alt); padding:10px 12px; border-radius:9px; border-left:3px solid var(--green);">
             <div style="display:flex; justify-content:space-between;">
-              <strong>1. 槓桿平倉與離岸美元荒防火牆（USD/JPY & Swap Lines）</strong>
-              <span class="tag tag-green" id="fwTag1">🟢 水管暢通</span>
+              <strong>1. 銅價與銅金比動能（實體需求溫度計）</strong>
+              <span class="tag tag-green" id="warnCopperTag">🟢 正常擴張</span>
             </div>
-            <div style="color:var(--text-secondary); font-size:12px; margin-top:4px;" id="fwDesc1">
-              Swap Lines 餘額僅 $1.14 億（遠低於 $100 億警戒線），USD/JPY 維持穩定；若日圓 1–3 天急升逾 2%–3%，須先停手等築底再進場。
+            <div style="color:var(--text-secondary); font-size:12px; margin-top:4px;" id="warnCopperDesc">
+              目前精煉銅 $5.95/lb、銅金比 0.165（高於 0.150 榮枯線），顯示工業與電網建設需求依然強勁。
             </div>
           </div>
 
-          <div style="background:var(--bg-card-alt); padding:10px 12px; border-radius:9px; border-left:3px solid var(--green);" id="fwBox2">
+          <div style="background:var(--bg-card-alt); padding:10px 12px; border-radius:9px; border-left:3px solid var(--green);">
             <div style="display:flex; justify-content:space-between;">
-              <strong>2. 企業信用違約防火牆（美國高收益債利差）</strong>
-              <span class="tag tag-green" id="fwTag2">🟢 利差 3.52% 安全</span>
+              <strong>2. 美國製造業新訂單 vs. 客戶端庫存（PMI 剪刀差）</strong>
+              <span class="tag tag-green" id="warnPmiTag">🟢 主動補庫存</span>
             </div>
-            <div style="color:var(--text-secondary); font-size:12px; margin-top:4px;" id="fwDesc2">
-              高收益債信貸利差維持在 3.52% 低檔（警戒線 4.5%–5.0%），企業融資尚未出現系統性違約潮。
+            <div style="color:var(--text-secondary); font-size:12px; margin-top:4px;" id="warnPmiDesc">
+              ISM PMI 55.4（新訂單 56.9 − 客戶庫存 42.6 = +14.3 pt）。若未來新訂單跌破 50 且庫存堆積則亮轉折紅燈。
             </div>
           </div>
 
-          <div style="background:var(--bg-card-alt); padding:10px 12px; border-radius:9px; border-left:3px solid var(--amber);" id="fwBox3">
+          <div style="background:var(--bg-card-alt); padding:10px 12px; border-radius:9px; border-left:3px solid var(--amber);">
             <div style="display:flex; justify-content:space-between;">
-              <strong>3. 實體需求熄火防火牆（銅油組合 ＋ 台灣領先指標）</strong>
-              <span class="tag tag-amber" id="fwTag3">🟡 銅強油穩（台領先微降）</span>
+              <strong>3. 台灣景氣對策信號與通膨黏著度（領先指標）</strong>
+              <span class="tag tag-amber" id="warnTwTag">🟡 領先指標微降</span>
             </div>
-            <div style="color:var(--text-secondary); font-size:12px; margin-top:4px;" id="fwDesc3">
-              銅金比 0.165 維持擴張、未見「銅油雙殺」；僅台灣國發會連 12 紅（39 分）領先指標微降，持續觀察是否跌破 38 分。
+            <div style="color:var(--text-secondary); font-size:12px; margin-top:4px;" id="warnTwDesc">
+              國發會連 12 紅（39 分，距黃紅燈 37 分僅差 2 分）且領先指標轉下滑；若分數跌破 38 但台灣 CPI 仍高於 2.3%，即啟動分批換現金機制。
             </div>
           </div>
         </div>
@@ -592,11 +578,11 @@
         <span style="font-size:12px; color:var(--text-secondary);" id="fxSyncTime">資料來源：Google Sheets API</span>
       </div>
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:10px;">
-        <div class="formula-item"><div class="pill-label">USD / TWD</div><div style="font-size:18px;font-weight:700;" id="fxUsdTwd">32.65</div></div>
-        <div class="formula-item"><div class="pill-label">USD / JPY（利差監控）</div><div style="font-size:18px;font-weight:700;" id="fxUsdJpy">157.80</div></div>
-        <div class="formula-item"><div class="pill-label">EUR / USD</div><div style="font-size:18px;font-weight:700;" id="fxEurUsd">1.0420</div></div>
-        <div class="formula-item"><div class="pill-label">GBP / USD</div><div style="font-size:18px;font-weight:700;" id="fxGbpUsd">1.2540</div></div>
-        <div class="formula-item"><div class="pill-label">S&P 500 指數</div><div style="font-size:18px;font-weight:700;" id="fxSp500">5,980</div></div>
+        <div class="formula-item"><div class="pill-label">USD / TWD</div><div style="font-size:18px;font-weight:700;" id="fxUsdTwd">33.05</div></div>
+        <div class="formula-item"><div class="pill-label">USD / JPY（利差監控）</div><div style="font-size:18px;font-weight:700;" id="fxUsdJpy">162.53</div></div>
+        <div class="formula-item"><div class="pill-label">EUR / USD</div><div style="font-size:18px;font-weight:700;" id="fxEurUsd">1.0626</div></div>
+        <div class="formula-item"><div class="pill-label">GBP / USD</div><div style="font-size:18px;font-weight:700;" id="fxGbpUsd">1.2731</div></div>
+        <div class="formula-item"><div class="pill-label">S&P 500 指數</div><div style="font-size:18px;font-weight:700;" id="fxSp500">7,393.40</div></div>
         <div class="formula-item"><div class="pill-label">台灣加權指數 (TAIEX)</div><div style="font-size:18px;font-weight:700;" id="fxTaiex">23,150</div></div>
       </div>
     </div>
@@ -675,12 +661,12 @@
       <div class="formula-box">
         <div class="formula-item">WALCL 資產負債表：<strong id="calcWalcl">$6.76 兆</strong></div>
         <span>−</span>
-        <div class="formula-item">TGA 財政部帳戶：<strong id="calcTga">$900.37 十億</strong></div>
+        <div class="formula-item">TGA 財政部帳戶：<strong id="calcTga">$9,003.7 億</strong></div>
         <span>−</span>
-        <div class="formula-item">ON RRP 隔夜逆回購：<strong id="calcRrp">$0.73 十億</strong></div>
+        <div class="formula-item">ON RRP 隔夜逆回購：<strong id="calcRrp">$7.3 億</strong></div>
         <span>＝</span>
         <div class="formula-item" style="border-color:var(--blue); background:rgba(56,189,248,0.14);">
-          真實美元淨流動性：<strong id="calcNetLiq" style="color:var(--blue); font-size:16px;">$5.86 兆美元</strong>
+          真實美元淨流動性：<strong id="calcNetLiq" style="color:var(--blue); font-size:16px;">$5.86 兆</strong>
         </div>
       </div>
     </div>
@@ -689,57 +675,29 @@
 
   <!-- TAB 5: Q4 -->
   <section class="tab-panel" id="tab-q4">
-    <!-- Lesson 20: Cross-Asset Allocation Decision Matrix -->
     <div class="panel-box" style="margin-bottom:16px;">
       <div class="panel-title">
-        <span>🎯 第 20 堂壓軸：四大宏觀劇本「跨資產配置決策矩陣」</span>
-        <span class="tag tag-amber">當下座標：劇本 A（高利率黏性＋實體基建擴張）</span>
+        <span>🛡️ 第 15–20 堂：三層過濾實戰框架與境外美元 / 套利交易風險診斷</span>
+        <span class="tag tag-blue">三層檢核全數啟動</span>
       </div>
-      <div style="overflow-x:auto;">
-        <table class="matrix-table">
-          <thead>
-            <tr>
-              <th>宏觀情境劇本</th>
-              <th>核心儀表板訊號組合</th>
-              <th>攻擊核心（高配）</th>
-              <th>防禦與收益（標配／增持）</th>
-              <th>避開地雷（減碼）</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr style="background:rgba(251, 191, 36, 0.1);">
-              <td><strong>劇本 A：高利率黏性＋實體基建擴張（目前）</strong></td>
-              <td>10Y 殖利率高檔（~5%）、油穩<strong>銅強鐵弱</strong>、雲端 CapEx 續增</td>
-              <td>具護城河的 AI 算力硬體、重電／電力基建、順差龍頭</td>
-              <td>短天期美債／高息美元現金（鎖定 4%+ 無風險利息）、黃金</td>
-              <td>高估值純軟體題材股、受中國通縮擠壓的傳統原物料、高槓桿幣</td>
-            </tr>
-            <tr>
-              <td><strong>劇本 B：軟著陸降息＋流動性回溫</strong></td>
-              <td>核心 PCE 回落至 ~2%、Fed 降息、10Y 殖利率下滑、TGA 放水</td>
-              <td>高成長科技股、<strong>比特幣（BTC）與主流公鏈</strong>、中小型成長股</td>
-              <td><strong>長天期美國公債</strong>（賺取降息資本利得）</td>
-              <td>過多現金（面臨再投資利率下滑）</td>
-            </tr>
-            <tr>
-              <td><strong>劇本 C：停滯性通膨或關稅衝擊</strong></td>
-              <td>關稅全面落地推升進口通膨、油價飆升、GDP 放緩</td>
-              <td>能源與戰略金屬（銅、稀土）、受關稅保護的本土建廠基建</td>
-              <td>抗通膨債券（TIPS）、黃金、短天期美元貨幣基金</td>
-              <td>依賴單一被課稅產地且無定價權的組裝廠、長天期公債</td>
-            </tr>
-            <tr>
-              <td><strong>劇本 D：硬著陸衰退或系統性平倉風暴</strong></td>
-              <td><strong>銅油雙殺</strong>、高收益債利差破 5%、USD/JPY 急跌或 Swap Lines 暴增</td>
-              <td><strong>全面撤出高風險攻擊部位，保留現金等待央行 QE</strong></td>
-              <td><strong>長天期美國公債</strong>、美元／日圓避險貨幣</td>
-              <td>槓桿部位、景氣循環股、大宗商品、高波動加密貨幣</td>
-            </tr>
-          </tbody>
-        </table>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:12px; font-size:13px;">
+        <div class="formula-item">
+          <div class="card-lesson">第一層：總經象限與央行方向（第 1–6 堂）</div>
+          <strong>美林過熱期 ＋ 高利率維持（Higher for Longer）</strong>
+          <p style="color:var(--text-secondary); font-size:12px; margin-top:4px;">美國核心 PCE 3.41%、台灣 CPI 2.53%，央行無法降息放水，配置重心偏向抗通膨原物料與短債現金流。</p>
+        </div>
+        <div class="formula-item">
+          <div class="card-lesson">第二層：跨市場流動性與匯率利差（第 8, 12, 16, 17 堂）</div>
+          <strong>ON RRP 見底 ＋ 監控日圓/瑞郎套利平倉</strong>
+          <p style="color:var(--text-secondary); font-size:12px; margin-top:4px;">離岸美元 SOFR 與融資貨幣（USD/JPY 162.53）若急劇波動，短線會觸發槓桿去槓桿無差別賣壓。</p>
+        </div>
+        <div class="formula-item">
+          <div class="card-lesson">第三層：供應鏈庫存與地緣關稅（第 10, 14, 18–20 堂）</div>
+          <strong>主動補庫存 ＋ 友岸外包供應鏈重組</strong>
+          <p style="color:var(--text-secondary); font-size:12px; margin-top:4px;">AI 伺服器與電網資本支出維持高檔，但須提防關稅壁壘帶來的「提前搶運後透支」效應。</p>
+        </div>
       </div>
     </div>
-
     <div class="cards-grid" id="grid-q4"></div>
   </section>
 </div>
@@ -754,13 +712,13 @@
     <button class="btn btn-sm" data-action="close-all">✕</button>
   </div>
   <p style="font-size:12px; color:var(--text-secondary); margin-bottom:12px;">
-    拖動滑桿或套用一鍵劇本，即時測試美林投資時鐘、三道風控防火牆（含 Swap Lines 與銅油組合）變化。
+    拖動滑桿或套用一鍵劇本，即時測試美林投資時鐘象限切換、銅金比與淨流動性變化（隨時可一鍵還原真實數據）。
   </p>
 
   <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:16px;">
-    <button class="btn btn-sm btn-amber" data-preset="stagflation">📉 劇本C：停滯性通膨</button>
-    <button class="btn btn-sm btn-danger" data-preset="crunch">💧 劇本D：離岸美元荒＋平倉風暴</button>
-    <button class="btn btn-sm btn-primary" data-preset="goldilocks">🌤️ 劇本B：良性降通膨軟著陸</button>
+    <button class="btn btn-sm btn-amber" data-preset="stagflation">📉 劇本1：過熱轉停滯性通膨</button>
+    <button class="btn btn-sm btn-danger" data-preset="crunch">💧 劇本2：信貸緊縮＋TGA抽水潮</button>
+    <button class="btn btn-sm btn-primary" data-preset="goldilocks">🌤️ 劇本3：良性降通膨軟著陸</button>
   </div>
 
   <div class="slider-group">
@@ -772,32 +730,32 @@
     <input type="range" id="simCpi" min="1.0" max="6.5" step="0.05" value="3.73" />
   </div>
   <div class="slider-group">
-    <div class="slider-head"><span>美國 10 年期公債殖利率 (%)</span><strong id="valDgs10">5.04%</strong></div>
-    <input type="range" id="simDgs10" min="2.5" max="6.5" step="0.02" value="5.04" />
+    <div class="slider-head"><span>美國 10 年期公債殖利率 (%)</span><strong id="valDgs10">5.07%</strong></div>
+    <input type="range" id="simDgs10" min="2.5" max="6.5" step="0.02" value="5.07" />
+  </div>
+  <div class="slider-group">
+    <div class="slider-head"><span>美國 2 年期公債殖利率 (%)</span><strong id="valDgs2">4.85%</strong></div>
+    <input type="range" id="simDgs2" min="2.0" max="6.5" step="0.02" value="4.85" />
   </div>
   <div class="slider-group">
     <div class="slider-head"><span>精煉銅價 ($/lb)</span><strong id="valCopper">$5.95</strong></div>
     <input type="range" id="simCopper" min="3.20" max="7.00" step="0.05" value="5.95" />
   </div>
   <div class="slider-group">
-    <div class="slider-head"><span>WTI 西德州原油 ($/桶)</span><strong id="valOil">$86.64</strong></div>
-    <input type="range" id="simOil" min="45" max="120" step="1" value="86.64" />
-  </div>
-  <div class="slider-group">
     <div class="slider-head"><span>黃金價格 ($/oz)</span><strong id="valGold">$3,608</strong></div>
     <input type="range" id="simGold" min="2200" max="4500" step="10" value="3608" />
+  </div>
+  <div class="slider-group">
+    <div class="slider-head"><span>美國 ISM 製造業新訂單指數</span><strong id="valOrders">56.9</strong></div>
+    <input type="range" id="simOrders" min="40.0" max="65.0" step="0.1" value="56.9" />
   </div>
   <div class="slider-group">
     <div class="slider-head"><span>高收益債信貸利差 (%)</span><strong id="valHy">3.52%</strong></div>
     <input type="range" id="simHy" min="2.5" max="8.5" step="0.05" value="3.52" />
   </div>
   <div class="slider-group">
-    <div class="slider-head"><span>央行貨幣互換額度 Swap Lines (百萬美元)</span><strong id="valSwap">$114M</strong></div>
-    <input type="range" id="simSwap" min="0" max="100000" step="500" value="114" />
-  </div>
-  <div class="slider-group">
-    <div class="slider-head"><span>美國財政部 TGA 餘額 (十億美元)</span><strong id="valTga">$900</strong></div>
-    <input type="range" id="simTga" min="300" max="1400" step="10" value="900" />
+    <div class="slider-head"><span>美國財政部 TGA 餘額（億美元）</span><strong id="valTga">$9,004 億</strong></div>
+    <input type="range" id="simTga" min="3000" max="14000" step="100" value="9004" />
   </div>
 
   <button class="btn btn-danger" style="width:100%; justify-content:center; margin-top:8px;" data-action="reset-baseline">
@@ -831,7 +789,7 @@
   <p id="modalLesson" class="card-lesson" style="margin-bottom:8px;"></p>
   <div id="modalInsight" class="card-insight" style="margin-bottom:12px;"></div>
   <div id="modalCalibrateBox" style="margin-bottom:12px;">
-    <label style="font-size:12px; color:var(--text-secondary);">手動覆寫基準數值（針對需每月校準之指標）</label>
+    <label id="modalCalLabel" style="font-size:12px; color:var(--text-secondary);">手動覆寫基準數值（針對需每月校準之指標）</label>
     <input type="number" step="any" id="modalValInput" />
   </div>
   <div id="modalLinks" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px;"></div>
@@ -859,7 +817,7 @@
     </div>
     <div><label>堂數標籤（例：第 21 堂：主權債務上限）</label><input type="text" id="newLessonTag" placeholder="第 21 堂：..." /></div>
     <div><label>指標名稱</label><input type="text" id="newTitle" placeholder="指標或策略名稱" /></div>
-    <div><label>顯示數值</label><input type="text" id="newDisplayVal" placeholder="例：102.5% 或 警戒中" /></div>
+    <div><label>顯示數值（請遵循單一中文單位：兆 / 億 / 萬）</label><input type="text" id="newDisplayVal" placeholder="例：102.5% 或 $3,200 億" /></div>
     <div><label>實戰總經心法</label><textarea id="newInsight" rows="3" placeholder="輸入課堂重點與交易判斷邏輯..."></textarea></div>
   </div>
   <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:14px;">
@@ -873,12 +831,27 @@
 <script>
 const DEFAULT_GAS_URL = 'https://script.google.com/macros/s/AKfycbzENrRbEgVQzQVp-BS_isJoNukBeYWizUaJ8j_2mXczIi2mgHMjnJtJoJ-x4kQj5t6JJg/exec';
 
-// Verified Baseline State (2026-12-31)
+// 純中文單一單位格式化函式（嚴格僅使用「兆」、「億」或「萬」，絕無雙單位複合詞或英文縮寫）
+function formatChineseUnit(yiAmount) {
+  const num = Number(yiAmount);
+  if (isNaN(num)) return '$0 億';
+  const sign = num < 0 ? '-' : '';
+  const abs = Math.abs(num);
+  if (abs >= 10000) {
+    return `${sign}$${(abs / 10000).toFixed(2)} 兆`;
+  }
+  if (abs >= 1) {
+    return `${sign}$${abs.toLocaleString('en-US', { minimumFractionDigits: abs >= 100 ? 1 : 2, maximumFractionDigits: 2 })} 億`;
+  }
+  return `${sign}$${Math.round(abs * 10000).toLocaleString('en-US')} 萬`;
+}
+
+// 內部金額統一以「億美元」為基準儲存，徹底杜絕單位混淆
 const DEFAULT_BASELINE = {
   updatedAt: '2026-12-31 (已驗證基準)',
-  fx: { usdTwd: 32.65, usdJpy: 157.80, eurUsd: 1.0420, gbpUsd: 1.2540, sp500: 5980, taiex: 23150 },
+  fx: { usdTwd: 33.05, usdJpy: 162.53, eurUsd: 1.0626, gbpUsd: 1.2731, sp500: 7393.40, taiex: 23150 },
   effr: 4.14,
-  dgs10: 5.04,
+  dgs10: 5.07,
   dgs2: 4.85,
   hySpread: 3.52,
   cpiYoY: 3.73,
@@ -886,30 +859,43 @@ const DEFAULT_BASELINE = {
   corePceYoY: 3.41,
   realGdp: 4.30,
   unrate: 4.00,
-  wtiOil: 86.64,
+  wtiOil: 81.00,
   copperLb: 5.95,
   goldPrice: 3608,
-  walcl: 6.76,           // Trillion
-  tga: 900.37,           // Billion
-  onRrp: 0.73,           // Billion
-  tradeBalance: -120.27, // Billion (-1,202.67 億美元)
-  swapLines: 114,        // Million ($1.14 億美元, FRED: SWPT)
+  walclYi: 67580.63,       // 6.76 兆美元 (= 67,580.63 億美元)
+  tgaYi: 9003.74,          // 9,003.74 億美元
+  onRrpYi: 7.25,           // 7.25 億美元
+  swapLinesYi: 1.14,       // 1.14 億美元
+  tradeBalanceYi: -1202.67,// -1,202.67 億美元
   ismPmi: 55.4,
   ismOrders: 56.9,
   ismCustInv: 42.6,
   twSignalScore: 39,
   twCpiYoY: 2.53,
   twCoreCpiYoY: 2.31,
-  twFxReserves: 5770,    // 億美元
-  sofrRate: 4.17,
-  usdChf: 0.865,
-  chinaPpiYoY: -2.2
+  twFxReservesYi: 5770,    // 5,770 億美元
+  sofrRate: 4.19,
+  usdChf: 0.865
 };
 
-let baseline = JSON.parse(localStorage.getItem('macro_baseline_v44')) || structuredClone(DEFAULT_BASELINE);
+// 讀取並自動清理舊版本錯位快取
+function loadCleanBaseline() {
+  try {
+    const raw = JSON.parse(localStorage.getItem('macro_baseline_v45'));
+    if (raw && typeof raw === 'object') {
+      const merged = { ...structuredClone(DEFAULT_BASELINE), ...raw };
+      if (merged.usIsmPmi > 80 || merged.ismPmi > 80 || merged.ismPmi < 20) merged.ismPmi = 55.4;
+      if (merged.fx && merged.fx.usdJpy < 80) merged.fx.usdJpy = 162.53;
+      return merged;
+    }
+  } catch (e) {}
+  return structuredClone(DEFAULT_BASELINE);
+}
+
+let baseline = loadCleanBaseline();
 let current = structuredClone(baseline);
 let isSimMode = false;
-let customCards = JSON.parse(localStorage.getItem('macro_custom_cards_v44')) || [];
+let customCards = JSON.parse(localStorage.getItem('macro_custom_cards_v45')) || [];
 let activeCalibrateKey = null;
 
 function showToast(msg) {
@@ -923,9 +909,8 @@ function showToast(msg) {
 function getIndicators() {
   const spread = (current.dgs10 - current.dgs2);
   const copperGold = (current.copperLb / current.goldPrice) * 100;
-  const netLiq = current.walcl - (current.tga + current.onRrp) / 1000;
+  const netLiqYi = current.walclYi - current.tgaYi - current.onRrpYi;
   const pmiScissors = current.ismOrders - current.ismCustInv;
-  const swapBil = current.swapLines / 100; // 百萬美元換算億美元
 
   return [
     {
@@ -935,7 +920,7 @@ function getIndicators() {
       sub: '聯準會基準利率定價錨點',
       status: current.effr >= 4.0 ? ['tag-amber', '高利率緊縮'] : ['tag-green', '中性寬鬆'],
       insight: '市場提前交易未來利率路徑預期。在核心通膨未回落至 2% 前，聯準會傾向維持 Higher for Longer。',
-      calKey: 'effr',
+      calKey: 'effr', calLabel: '聯邦基金有效利率 (%)',
       links: [{ label: 'FRED EFFR ↗', url: 'https://fred.stlouisfed.org/series/EFFR' }]
     },
     {
@@ -945,20 +930,20 @@ function getIndicators() {
       sub: `核心 CPI：${current.coreCpiYoY.toFixed(2)}%（高於 2% 警戒線）`,
       status: current.cpiYoY >= 2.5 ? ['tag-red', '通膨黏著升溫'] : ['tag-green', '溫和受控'],
       insight: '整體 CPI 測市場情緒，核心 PCE 是聯準會 2% 羅盤。油價波動屬短期雜訊，核心服務與房租黏著性才決定利率方向。',
-      calKey: 'cpiYoY',
+      calKey: 'cpiYoY', calLabel: '美國整體 CPI 年增率 (%)',
       links: [
         { label: 'FRED CPIAUCSL ↗', url: 'https://fred.stlouisfed.org/series/CPIAUCSL' },
         { label: 'FRED PCEPILFE ↗', url: 'https://fred.stlouisfed.org/series/PCEPILFE' }
       ]
     },
     {
-      id: 'gdp', quarter: 'q1', overview: false, lesson: '第 3 堂：國家經濟總成績單',
+      id: 'gdp', quarter: 'q1', overview: true, lesson: '第 3 堂：國家經濟總成績單',
       title: '美國實質 GDP 季增年率',
       display: `+${current.realGdp.toFixed(2)}%`,
       sub: 'GDP = C + I + G + (X - M) 實質成長動能',
       status: current.realGdp >= 2.0 ? ['tag-green', '強勁擴張'] : ['tag-red', '成長放緩'],
       insight: '重點看剔除通膨的實質成長率。若進口 (M) 大增主因為資本設備與原物料（同步計入投資 I），代表產業擴產。',
-      calKey: 'realGdp',
+      calKey: 'realGdp', calLabel: '美國實質 GDP 季增年率 (%)',
       links: [{ label: 'FRED GDP ↗', url: 'https://fred.stlouisfed.org/series/A191RL1Q225SBEA' }]
     },
     {
@@ -968,17 +953,17 @@ function getIndicators() {
       sub: '須搭配勞動參與率驗證真偽',
       status: current.unrate <= 4.3 ? ['tag-green', '就業穩健'] : ['tag-amber', '降溫觀察'],
       insight: '失業率若因勞動力退出市場（參與率下降）而下滑屬假性改善；景氣循環股應買在高本益比谷底、賣在低本益比頂點。',
-      calKey: 'unrate',
+      calKey: 'unrate', calLabel: '美國失業率 (%)',
       links: [{ label: 'FRED UNRATE ↗', url: 'https://fred.stlouisfed.org/series/UNRATE' }]
     },
     {
       id: 'walcl', quarter: 'q1', overview: false, lesson: '第 5 堂：央行工具箱 (QE / QT)',
       title: '聯準會資產負債表規模 (WALCL)',
-      display: `$${current.walcl.toFixed(2)} 兆`,
+      display: formatChineseUnit(current.walclYi),
       sub: 'QT 量化緊縮水位追蹤',
       status: ['tag-blue', '資產負債表收斂'],
       insight: 'QE 印鈔買債增加資金數量，QT 縮表回收市場流動性，需與點陣圖中位數變化合併判讀。',
-      calKey: 'walcl',
+      calKey: 'walclYi', calLabel: '聯準會資產負債表規模（億美元）',
       links: [{ label: 'FRED WALCL ↗', url: 'https://fred.stlouisfed.org/series/WALCL' }]
     },
     {
@@ -988,7 +973,7 @@ function getIndicators() {
       sub: `連 12 紅創紀錄（核心 CPI ${current.twCoreCpiYoY.toFixed(2)}%）`,
       status: current.twSignalScore >= 38 ? ['tag-amber', '過熱紅燈（領先微降）'] : ['tag-blue', '黃紅燈降溫'],
       insight: '連續 12 個月亮出紅燈，但分數由 40 降至 39 且領先指標轉下滑；若跌破 38 分而 CPI 仍 >2.3%，將轉入停滯性通膨。',
-      calKey: 'twSignalScore',
+      calKey: 'twSignalScore', calLabel: '台灣景氣對策信號分數（9–45分）',
       links: [
         { label: '國發會景氣指標 ↗', url: 'https://index.ndc.gov.tw/' },
         { label: '主計總處物價 ↗', url: 'https://www.stat.gov.tw/' }
@@ -1000,8 +985,8 @@ function getIndicators() {
       display: `${current.dgs10.toFixed(2)}% / ${current.dgs2.toFixed(2)}%`,
       sub: `10Y - 2Y 利差：${spread >= 0 ? '+' : ''}${spread.toFixed(2)}%`,
       status: spread < 0 ? ['tag-red', '殖利率倒掛預警'] : ['tag-amber', '正斜率（高檔緊縮）'],
-      insight: '債券價格與殖利率呈反向蹺蹺板。目前曲線維持正斜率 (+19 bps)，但雙雙逼近 5% 高檔，持續測試企業融資承受度。',
-      calKey: 'dgs10',
+      insight: '債券價格與殖利率呈反向蹺蹺板。目前曲線維持正斜率，但長短率雙雙逼近 5% 高檔，持續測試企業融資承受度。',
+      calKey: 'dgs10', calLabel: '美國 10 年期公債殖利率 (%)',
       links: [
         { label: 'FRED DGS10 ↗', url: 'https://fred.stlouisfed.org/series/DGS10' },
         { label: 'FRED T10Y2Y ↗', url: 'https://fred.stlouisfed.org/series/T10Y2Y' }
@@ -1010,7 +995,7 @@ function getIndicators() {
     {
       id: 'fx_carry', quarter: 'q2', overview: false, lesson: '第 8 堂：利差與熱錢流向',
       title: '美元兌日圓 / 美元兌台幣匯率',
-      display: `¥${current.fx.usdJpy.toFixed(2)} / NT$${current.fx.usdTwd.toFixed(2)}`,
+      display: `¥${Number(current.fx.usdJpy).toFixed(2)} / NT$${Number(current.fx.usdTwd).toFixed(2)}`,
       sub: '美日利差驅動套利交易水位',
       status: ['tag-blue', '利差交易活躍'],
       insight: '若日本央行意外鷹派升息引發日圓急升，高槓桿套利平倉會導致美股科技股與加密貨幣短線無差別賣壓。',
@@ -1020,11 +1005,11 @@ function getIndicators() {
     {
       id: 'copper_gold', quarter: 'q2', overview: true, lesson: '第 9 & 18 堂：大宗商品週期密碼',
       title: '銅金比景氣溫度計 & 銅油組合',
-      display: `${copperGold.toFixed(3)} ｜ WTI $${current.wtiOil.toFixed(0)}`,
+      display: `${copperGold.toFixed(3)} ｜ WTI $${Math.round(current.wtiOil)}`,
       sub: `精煉銅 $${current.copperLb.toFixed(2)}/lb ｜ 黃金 $${current.goldPrice.toLocaleString()}/oz`,
-      status: (current.copperLb < 4.5 && current.wtiOil < 70) ? ['tag-red', '銅油雙殺衰退警訊'] : ['tag-green', '銅強油穩（基建有撐）'],
-      insight: '「供給增產油跌＋銅強」為良性降通膨；若出現「油跌＋銅也跌（銅油雙殺）」則是全球需求全面熄火與衰退警訊。',
-      calKey: 'copperLb',
+      status: copperGold >= 0.150 ? ['tag-green', '良性擴張（基建有撐）'] : ['tag-amber', '避險升溫 (< 0.150)'],
+      insight: '「供給增加油跌＋銅強」為良性降通膨；若出現「油跌＋銅也跌（銅油雙殺）」則是全球需求全面熄火衰退警訊。',
+      calKey: 'copperLb', calLabel: '精煉銅價 ($/lb)',
       links: [
         { label: 'MacroMicro 銅金比 ↗', url: 'https://www.macromicro.me/series/4481/copper-gold-ratio' },
         { label: 'FRED 精煉銅 ↗', url: 'https://fred.stlouisfed.org/series/PCOPPUSDM' }
@@ -1037,7 +1022,7 @@ function getIndicators() {
       sub: '50 榮枯線基準（版權限制不走 FRED API）',
       status: current.ismPmi >= 50 ? ['tag-green', '偏多 / 擴張'] : ['tag-red', '製造業萎縮'],
       insight: 'ISM 製造業 PMI 維持 55.4 強勁擴張區間。受版權限制無法透過 FRED 自動抓數，請點擊下方權威連結每月核對校準。',
-      calKey: 'ismPmi',
+      calKey: 'ismPmi', calLabel: '美國 ISM 製造業 PMI（20–80）',
       links: [
         { label: 'MacroMicro ISM ↗', url: 'https://www.macromicro.me/charts/7/ism' },
         { label: 'Trading Economics ↗', url: 'https://tradingeconomics.com/united-states/manufacturing-pmi' }
@@ -1050,7 +1035,7 @@ function getIndicators() {
       sub: `新訂單 ${current.ismOrders.toFixed(1)} − 客戶端庫存 ${current.ismCustInv.toFixed(1)}`,
       status: pmiScissors > 0 ? ['tag-green', '主動補庫存'] : ['tag-red', '被動補庫存預警'],
       insight: '新訂單高於 50 且客戶庫存偏低（42.6），工廠處於「主動叫料、拉高稼動率」階段；一旦新訂單跌破 50 且庫存堆積即反轉。',
-      calKey: 'ismOrders',
+      calKey: 'ismOrders', calLabel: '美國 ISM 新訂單指數',
       links: [
         { label: 'MacroMicro 新訂單 (267) ↗', url: 'https://www.macromicro.me/series/267/ism-manufacturing-neworders' },
         { label: 'MacroMicro 客戶庫存 (277) ↗', url: 'https://www.macromicro.me/series/277/ism-manufacturing-customersinventories' }
@@ -1060,20 +1045,20 @@ function getIndicators() {
       id: 'hy_spread', quarter: 'q3', overview: false, lesson: '第 11 堂：AI CapEx 與信貸循環',
       title: '美國高收益債信貸利差 (BAMLH0A0HYM2)',
       display: current.hySpread.toFixed(2) + '%',
-      sub: '警戒門檻：4.50%–5.00%（第二道風控防火牆）',
-      status: current.hySpread >= 4.5 ? ['tag-red', '信用緊縮警報'] : ['tag-green', '信貸市場平穩'],
+      sub: '警戒門檻：5.00%（信用違約壓力測試）',
+      status: current.hySpread >= 5.0 ? ['tag-red', '信用緊縮警報'] : ['tag-green', '信貸市場平穩'],
       insight: '實戰法則：「信貸利差擴大（>5%）＋ 科技巨頭砍 AI CapEx ＝ 買美債避險、避開高估值上游硬體供應鏈」。',
-      calKey: 'hySpread',
+      calKey: 'hySpread', calLabel: '高收益債信貸利差 (%)',
       links: [{ label: 'FRED BAMLH0A0HYM2 ↗', url: 'https://fred.stlouisfed.org/series/BAMLH0A0HYM2' }]
     },
     {
       id: 'tga_rrp', quarter: 'q3', overview: false, lesson: '第 12 堂：財政吸金與蓄水池',
       title: '財政部 TGA 帳戶 / 隔夜逆回購 ON RRP',
-      display: `$${current.tga.toFixed(2)}B / $${current.onRrp.toFixed(2)}B`,
-      sub: `真實美元淨流動性：$${netLiq.toFixed(2)} 兆美元`,
-      status: current.onRrp < 50 ? ['tag-amber', 'ON RRP 蓄水池見底'] : ['tag-green', '緩衝資金充足'],
-      insight: '單位已與 FRED 統一為「十億美元 (Billions)」。ON RRP 僅剩 $0.73B（7.3 億美元），已無緩衝墊，TGA 增減將直接影響市場熱錢。',
-      calKey: 'tga',
+      display: `${formatChineseUnit(current.tgaYi)} / ${formatChineseUnit(current.onRrpYi)}`,
+      sub: `真實美元淨流動性：${formatChineseUnit(netLiqYi)}`,
+      status: current.onRrpYi < 500 ? ['tag-amber', 'ON RRP 蓄水池見底'] : ['tag-green', '緩衝資金充足'],
+      insight: '全站嚴格採單一中文單位。ON RRP 僅剩 $7.25 億，已無緩衝墊，財政部 TGA 發債吸金將直接抽乾市場熱錢。',
+      calKey: 'tgaYi', calLabel: '美國財政部 TGA 帳戶餘額（億美元）',
       links: [
         { label: 'FRED WTREGEN (TGA) ↗', url: 'https://fred.stlouisfed.org/series/WTREGEN' },
         { label: 'FRED RRPONTSYD ↗', url: 'https://fred.stlouisfed.org/series/RRPONTSYD' }
@@ -1082,55 +1067,45 @@ function getIndicators() {
     {
       id: 'bop_reserves', quarter: 'q3', overview: false, lesson: '第 13 堂：國際收支與防彈衣',
       title: '美國月度貿易逆差 / 台灣外匯存底',
-      display: `-$${Math.abs(current.tradeBalance).toFixed(2)}B / $${current.twFxReserves.toLocaleString()}億`,
-      sub: '美國貿易逆差 -$1,202.67 億美元 ｜ 台灣經常帳順差護城河',
+      display: `${formatChineseUnit(current.tradeBalanceYi)} / ${formatChineseUnit(current.twFxReservesYi)}`,
+      sub: '美國貿易逆差 -$1,202.67 億 ｜ 台灣經常帳順差護城河',
       status: ['tag-blue', '台灣外匯存底充足'],
       insight: '「經常帳順差 ＋ 充足外匯存底」是新興市場面對強勢美元與熱錢撤退時最強的防彈衣；雙赤字國家則會被迫逆勢升息傷及股市。',
-      calKey: 'tradeBalance',
+      calKey: 'tradeBalanceYi', calLabel: '美國月度貿易收支（億美元，逆差請填負數）',
       links: [{ label: 'FRED BOPGSTB ↗', url: 'https://fred.stlouisfed.org/series/BOPGSTB' }]
     },
     {
-      id: 'swap_lines', quarter: 'q4', overview: true, lesson: '第 16 堂：離岸美元管道與央行急救',
-      title: '聯準會央行貨幣互換餘額 (Swap Lines)',
-      display: `$${current.swapLines.toLocaleString()}M（$${swapBil.toFixed(2)} 億）`,
-      sub: `FRED 代碼：SWPT ｜ 隔夜 SOFR：${current.sofrRate.toFixed(2)}%`,
-      status: current.swapLines >= 10000 ? ['tag-red', '🚨 離岸美元荒警報'] : ['tag-green', '🟢 美元水管暢通'],
-      insight: '監控海外銀行是否借不到離岸美元（Eurodollar）。接近零代表金融體系正常；若短期暴衝至數百億美元以上，代表海外擠兌且聯準會將被迫救市。',
-      calKey: 'swapLines',
+      id: 'sofr_eurodollar', quarter: 'q4', overview: false, lesson: '第 16 堂：歐洲美元體系與 Swap Lines',
+      title: '有擔保隔夜融資利率 (SOFR) 與離岸美元',
+      display: `${current.sofrRate.toFixed(2)}% ｜ 互換 ${formatChineseUnit(current.swapLinesYi)}`,
+      sub: `SOFR − EFFR 利差：${(current.sofrRate - current.effr >= 0 ? '+' : '')}${(current.sofrRate - current.effr).toFixed(2)}%`,
+      status: (current.sofrRate - current.effr) > 0.08 ? ['tag-red', '離岸美元錢荒'] : ['tag-green', '離岸拆借正常'],
+      insight: '監控境外美元體系（Eurodollar）與央行貨幣互換額度 (SWPT)。若 SOFR 異常飆升突破上限，代表離岸美元荒爆發。',
+      calKey: 'sofrRate', calLabel: 'SOFR 利率 (%)',
       links: [
-        { label: 'FRED SWPT (Swap Lines) ↗', url: 'https://fred.stlouisfed.org/series/SWPT' },
-        { label: 'FRED SOFR ↗', url: 'https://fred.stlouisfed.org/series/SOFR' }
+        { label: 'FRED SOFR ↗', url: 'https://fred.stlouisfed.org/series/SOFR' },
+        { label: 'FRED SWPT ↗', url: 'https://fred.stlouisfed.org/series/SWPT' }
       ]
     },
     {
       id: 'carry_dual', quarter: 'q4', overview: false, lesson: '第 17 堂：雙融資貨幣平倉監控',
       title: '瑞郎與日圓融資貨幣 (USD/CHF & USD/JPY)',
-      display: `${current.usdChf.toFixed(3)} / ${current.fx.usdJpy.toFixed(2)}`,
-      sub: '第一道防火牆：USD/JPY 1–3 天急跌 >2–3% 即減槓桿',
+      display: `${current.usdChf.toFixed(3)} / ${Number(current.fx.usdJpy).toFixed(2)}`,
+      sub: '低息融資貨幣急升 ＝ 全球去槓桿警報',
       status: ['tag-blue', '融資成本偏低'],
-      insight: '日圓急升代表跨國套利平倉收網，機構會無差別拋售科技股與 BTC 還債；須等 USD/JPY 止跌築底與 Swap Lines 平穩再分批入場。',
-      calKey: 'usdChf',
+      insight: '套利平倉帶來短線籌碼面無差別賣壓（Margin Call 拋售流動性最佳的科技股與 BTC），等賣壓宣洩後基本面才會重新接管盤面。',
+      calKey: 'usdChf', calLabel: '美元兌瑞郎匯率 (USD/CHF)',
       links: [{ label: 'FRED DEXSZUS (瑞郎) ↗', url: 'https://fred.stlouisfed.org/series/DEXSZUS' }]
     },
     {
-      id: 'geopolitics_14', quarter: 'q4', overview: false, lesson: '第 14 堂：地緣經濟與關稅壁壘',
-      title: '關稅搶運效應與友岸外包供應鏈重組',
-      display: '提前搶運 → 供給通膨',
-      sub: '供應鏈三問法：誰被課稅、訂單轉去哪、蓋新廠買什麼',
-      status: ['tag-amber', '重電與海外建廠受惠'],
-      insight: '關稅生效前 1–3 個月進口商提前拉貨推升海運運價；生效後墊高通膨地板、延後降息，重電與機電基建賣水人為結構性贏家。',
+      id: 'geopolitics_18_20', quarter: 'q4', overview: false, lesson: '第 14 & 18–20 堂：地緣供應鏈與全周期實戰',
+      title: '關稅搶運效應與友岸外包供應鏈追蹤',
+      display: '提前備貨 → 透支回落',
+      sub: '貿易壁壘對海運運價與核心商品通膨之兩階段衝擊',
+      status: ['tag-amber', '供給面通膨黏著'],
+      insight: '關稅生效前 3 個月進口商搶運推升海運運價與出口脈衝；生效後推升供給面商品通膨，迫使聯準會延後或暫停降息。',
       calKey: null,
       links: [{ label: 'MacroMicro 全球貿易 ↗', url: 'https://www.macromicro.me/' }]
-    },
-    {
-      id: 'china_deflation_19', quarter: 'q4', overview: false, lesson: '第 19 堂：世界工廠轉型與通縮輸出',
-      title: '中國工業 PPI 通縮與產能外溢分化',
-      display: `PPI ${current.chinaPpiYoY.toFixed(1)}% ｜ 銅強鐵弱`,
-      sub: '資產負債表衰退與房地產去槓桿常態化',
-      status: ['tag-amber', '製造業兩極分化'],
-      insight: '避開與中國低價產能重疊的標準化中游製造業（鋼鐵、石化、太陽能模組、成熟製程），聚焦受歐美保護與 AI CapEx 帶動的高階硬體。',
-      calKey: 'chinaPpiYoY',
-      links: [{ label: 'MacroMicro 中國 PPI ↗', url: 'https://www.macromicro.me/collections/21/cn-price-relative/158/cn-ppi' }]
     }
   ];
 }
@@ -1186,16 +1161,16 @@ function setClockUI(quad, auto) {
       title: '🔥 過熱期（Overheat）', pill: '🔥 過熱期 (Overheat)', color: 'var(--amber)',
       pillSub: `GDP +${current.realGdp.toFixed(1)}% ＋ CPI ${current.cpiYoY.toFixed(2)}%`,
       cond: `總經條件：經濟成長強勁（實質 GDP +${current.realGdp.toFixed(2)}%）＋ 通膨升溫黏著（美國 CPI ${current.cpiYoY.toFixed(2)}%、台灣 CPI ${current.twCpiYoY.toFixed(2)}%）。`,
-      asset: '原物料／大宗商品（精煉銅、原油、AI 算力與電力基建龍頭）',
-      note: '⚠️ 劇本 A（過熱期中後段）操作心法：高配 AI 硬體與電力基建，並保留 30%–40% 高息短天期美債／美元現金，靜待降息轉折或防火牆訊號。'
+      asset: '原物料／大宗商品（精煉銅、原油、抗通膨上游龍頭股）',
+      note: '⚠️ 過熱期中後段操作心法：尚未確認轉入停滯性通膨前不急著全抱現金，建議採「60%–70% 核心抗通膨原物料 ＋ 30%–40% 高流動性短債／貨幣基金」攻守兼備。'
     },
     stagflation: {
       x2: 168, y2: 168, badge: '警示定位：停滯性通膨', badgeClass: 'tag-red',
       title: '🚨 停滯性通膨（Stagflation）', pill: '🚨 停滯性通膨', color: 'var(--red)',
       pillSub: `GDP 放緩 (${current.realGdp.toFixed(1)}%) ＋ CPI 高檔 (${current.cpiYoY.toFixed(2)}%)`,
-      cond: `總經條件：經濟成長下滑（實質 GDP ${current.realGdp.toFixed(2)}%）＋ 物價仍高（CPI ${current.cpiYoY.toFixed(2)}%），央行面臨兩難。`,
-      asset: '高流動性現金（短天期美國國庫券、TIPS 抗通膨債、黃金）',
-      note: '🛡️ 劇本 C 防禦配置：減碼無定價權製造業與長天期公債，拉高美元現金與黃金比例。'
+      cond: `總經條件：經濟成長下滑（實質 GDP ${current.realGdp.toFixed(2)}%）＋ 物價仍高（CPI ${current.cpiYoY.toFixed(2)}%），央行面臨不敢降息亦不敢大幅緊縮之兩難。`,
+      asset: '高流動性現金（短天期美國國庫券、高利定存、貨幣市場基金）',
+      note: '🛡️ 股債雙殺防禦劇本：分批獲利了結原物料與景氣循環股，拉高現金部位至 60% 以上，靜待通膨真正落底。'
     },
     recession: {
       x2: 52, y2: 168, badge: '象限檢視：衰退期', badgeClass: 'tag-green',
@@ -1203,15 +1178,15 @@ function setClockUI(quad, auto) {
       pillSub: `GDP 萎縮 (${current.realGdp.toFixed(1)}%) ＋ 通膨降溫 (${current.cpiYoY.toFixed(2)}%)`,
       cond: `總經條件：經濟需求萎縮且通膨回落（CPI ${current.cpiYoY.toFixed(2)}%），央行啟動激進降息循環救市。`,
       asset: '長天期美國公債、投資等級債（賺取殖利率下滑資本利得）',
-      note: '🏦 劇本 D 避險配置：全面撤出高槓桿與景氣循環股，重壓長天期美債鎖定高息與降息價差。'
+      note: '🏦 避開殺獲利中的景氣循環股，重壓長天期美債鎖定高息與降息價差。'
     },
     recovery: {
       x2: 52, y2: 52, badge: '象限檢視：復甦期', badgeClass: 'tag-blue',
       title: '🌱 復甦期（Recovery / 金髮女孩經濟）', pill: '🌱 復甦期', color: 'var(--blue)',
       pillSub: `GDP 回升 (+${current.realGdp.toFixed(1)}%) ＋ 通膨溫和 (${current.cpiYoY.toFixed(2)}%)`,
-      cond: `總經條件：經濟重返成長軌道且通膨溫和受控，央行啟動軟著陸降息並釋放流動性。`,
-      asset: '高成長科技股、比特幣（BTC）與主流公鏈、長天期美債',
-      note: '🚀 劇本 B 進攻配置：無風險利率下降搭配企業獲利擴張，風險資產迎來全面估值修復行情。'
+      cond: `總經條件：經濟重返成長軌道且通膨溫和受控，央行維持寬鬆資金環境。`,
+      asset: '股票資產（AI 科技成長股、半導體與景氣循環領頭羊）',
+      note: '🚀 企業獲利擴張搭配低資金成本，是風險資產表現最佳的甜蜜點。'
     }
   };
 
@@ -1232,41 +1207,6 @@ function setClockUI(quad, auto) {
   }
 }
 
-function updateFirewalls() {
-  let alertCount = 0;
-
-  // Firewall 1: Swap Lines & Leverage
-  const fw1Alert = current.swapLines >= 10000;
-  if (fw1Alert) alertCount++;
-  document.getElementById('fwTag1').className = fw1Alert ? 'tag tag-red' : 'tag tag-green';
-  document.getElementById('fwTag1').textContent = fw1Alert ? `🚨 Swap Lines $${(current.swapLines/100).toFixed(1)}億警報` : '🟢 水管暢通';
-  document.getElementById('fwBox1').style.borderLeftColor = fw1Alert ? 'var(--red)' : 'var(--green)';
-  document.getElementById('fwDesc1').textContent = `Swap Lines 餘額 $${(current.swapLines/100).toFixed(2)} 億（警戒線 $100 億），USD/JPY ${current.fx.usdJpy.toFixed(2)}；若日圓急升逾 2%–3% 須先停手等築底再進場。`;
-
-  // Firewall 2: High Yield Credit Spread
-  const fw2Alert = current.hySpread >= 4.5;
-  if (fw2Alert) alertCount++;
-  document.getElementById('fwTag2').className = fw2Alert ? 'tag tag-red' : 'tag tag-green';
-  document.getElementById('fwTag2').textContent = fw2Alert ? `🚨 利差 ${current.hySpread.toFixed(2)}% 違約警報` : `🟢 利差 ${current.hySpread.toFixed(2)}% 安全`;
-  document.getElementById('fwBox2').style.borderLeftColor = fw2Alert ? 'var(--red)' : 'var(--green)';
-
-  // Firewall 3: Copper-Oil Double Kill
-  const fw3Alert = (current.copperLb < 4.5 && current.wtiOil < 70);
-  if (fw3Alert) alertCount++;
-  document.getElementById('fwTag3').className = fw3Alert ? 'tag tag-red' : 'tag tag-amber';
-  document.getElementById('fwTag3').textContent = fw3Alert ? '🚨 銅油雙殺衰退警報' : '🟡 銅強油穩（台領先微降）';
-  document.getElementById('fwBox3').style.borderLeftColor = fw3Alert ? 'var(--red)' : 'var(--amber)';
-
-  const overall = document.getElementById('firewallOverallTag');
-  if (alertCount === 0) {
-    overall.className = 'tag tag-green';
-    overall.textContent = '🟢 0/3 觸發警報（運作安全）';
-  } else {
-    overall.className = 'tag tag-red';
-    overall.textContent = `🚨 ${alertCount}/3 觸發風控警報（啟動減碼防禦）`;
-  }
-}
-
 function renderAll() {
   const items = getIndicators();
   const allItems = [...items, ...customCards];
@@ -1277,25 +1217,24 @@ function renderAll() {
   document.getElementById('grid-q3').innerHTML = allItems.filter(i => i.quarter === 'q3').map(renderCardHTML).join('');
   document.getElementById('grid-q4').innerHTML = allItems.filter(i => i.quarter === 'q4').map(renderCardHTML).join('');
 
-  // Top Pills & Calculators
+  // Top Pills & Calculators（全部採純中文單一單位）
   const spread = current.dgs10 - current.dgs2;
   const copperGold = (current.copperLb / current.goldPrice) * 100;
-  const netLiq = current.walcl - (current.tga + current.onRrp) / 1000;
-  const swapBil = current.swapLines / 100;
+  const netLiqYi = current.walclYi - current.tgaYi - current.onRrpYi;
 
   document.getElementById('pillYield').textContent = `${current.dgs10.toFixed(2)}% / ${current.dgs2.toFixed(2)}%`;
   document.getElementById('pillYieldSub').textContent = `利差 ${spread >= 0 ? '+' : ''}${spread.toFixed(2)}%（${spread < 0 ? '🔴 倒掛預警' : '🟢 正斜率'}）`;
   document.getElementById('pillCopperGold').textContent = copperGold.toFixed(3);
   document.getElementById('pillCopperGoldSub').textContent = `銅 $${current.copperLb.toFixed(2)}/lb ÷ 金 $${current.goldPrice.toLocaleString()}/oz × 100`;
-  document.getElementById('pillNetLiq').textContent = `$${netLiq.toFixed(2)} 兆 ｜ $${swapBil.toFixed(2)} 億`;
-  document.getElementById('pillNetLiqSub').textContent = `淨流動性 $${netLiq.toFixed(2)}兆 ｜ Swap Lines $${current.swapLines.toLocaleString()}M`;
+  document.getElementById('pillNetLiq').textContent = formatChineseUnit(netLiqYi);
+  document.getElementById('pillNetLiqSub').textContent = `WALCL ${formatChineseUnit(current.walclYi)} − TGA ${formatChineseUnit(current.tgaYi)} − RRP ${formatChineseUnit(current.onRrpYi)}`;
   document.getElementById('pillTwMacro').textContent = `${current.twSignalScore >= 38 ? '🔴' : '🟡'} ${current.twSignalScore} 分 ｜ CPI ${current.twCpiYoY.toFixed(2)}%`;
 
   // Q3 Calculator
-  document.getElementById('calcWalcl').textContent = `$${current.walcl.toFixed(2)} 兆`;
-  document.getElementById('calcTga').textContent = `$${current.tga.toFixed(2)} 十億`;
-  document.getElementById('calcRrp').textContent = `$${current.onRrp.toFixed(2)} 十億`;
-  document.getElementById('calcNetLiq').textContent = `$${netLiq.toFixed(2)} 兆美元`;
+  document.getElementById('calcWalcl').textContent = formatChineseUnit(current.walclYi);
+  document.getElementById('calcTga').textContent = formatChineseUnit(current.tgaYi);
+  document.getElementById('calcRrp').textContent = formatChineseUnit(current.onRrpYi);
+  document.getElementById('calcNetLiq').textContent = formatChineseUnit(netLiqYi);
 
   // FX Strip
   document.getElementById('fxUsdTwd').textContent = Number(current.fx.usdTwd).toFixed(2);
@@ -1305,12 +1244,31 @@ function renderAll() {
   document.getElementById('fxSp500').textContent = Number(current.fx.sp500).toLocaleString();
   document.getElementById('fxTaiex').textContent = Number(current.fx.taiex).toLocaleString();
 
-  updateFirewalls();
+  // Overheat Warning Tags
+  const warnCopperTag = document.getElementById('warnCopperTag');
+  if (copperGold >= 0.150) {
+    warnCopperTag.className = 'tag tag-green';
+    warnCopperTag.textContent = '🟢 正常擴張';
+  } else {
+    warnCopperTag.className = 'tag tag-red';
+    warnCopperTag.textContent = '🔴 避險警訊 (<0.150)';
+  }
+  document.getElementById('warnCopperDesc').textContent = `目前精煉銅 $${current.copperLb.toFixed(2)}/lb、銅金比 ${copperGold.toFixed(3)}（0.150 榮枯分水嶺）。`;
+
+  const warnPmiTag = document.getElementById('warnPmiTag');
+  if (current.ismOrders >= 50) {
+    warnPmiTag.className = 'tag tag-green';
+    warnPmiTag.textContent = '🟢 主動補庫存';
+  } else {
+    warnPmiTag.className = 'tag tag-red';
+    warnPmiTag.textContent = '🔴 新訂單萎縮 (<50)';
+  }
+
   evaluateClock();
   document.getElementById('simBanner').classList.toggle('active', isSimMode);
 }
 
-// Sync from Google Apps Script Web App API
+// Sync from Google Apps Script Web App API（內建欄位錯位防呆校驗）
 async function syncFromCloudAPI() {
   const url = localStorage.getItem('macro_gas_url') || DEFAULT_GAS_URL;
   showToast('🔄 正在連線 Google 試算表雲端 API 同步最新數據...');
@@ -1320,12 +1278,23 @@ async function syncFromCloudAPI() {
     const data = await res.json();
     if (data.status !== 'ok') throw new Error('API 回傳異常');
 
-    if (data.fx && typeof data.fx.usdTwd === 'number') baseline.fx.usdTwd = data.fx.usdTwd;
-    if (data.fx && typeof data.fx.usdJpy === 'number') baseline.fx.usdJpy = data.fx.usdJpy;
-    if (data.fx && typeof data.fx.eurUsd === 'number') baseline.fx.eurUsd = data.fx.eurUsd;
-    if (data.fx && typeof data.fx.gbpUsd === 'number') baseline.fx.gbpUsd = data.fx.gbpUsd;
-    if (data.fx && typeof data.fx.sp500 === 'number') baseline.fx.sp500 = data.fx.sp500;
-    if (data.fx && typeof data.fx.taiex === 'number') baseline.fx.taiex = data.fx.taiex;
+    // FX 區間防呆校驗（防止舊版列位順移把台幣 33.05 塞進日圓欄位）
+    if (data.fx) {
+      if (typeof data.fx.usdTwd === 'number' && data.fx.usdTwd > 25 && data.fx.usdTwd < 40) {
+        baseline.fx.usdTwd = data.fx.usdTwd;
+      }
+      if (typeof data.fx.usdJpy === 'number') {
+        if (data.fx.usdJpy > 80) {
+          baseline.fx.usdJpy = data.fx.usdJpy;
+        } else if (data.fx.usdJpy > 25 && data.fx.usdJpy < 40) {
+          baseline.fx.usdTwd = data.fx.usdJpy;
+        }
+      }
+      if (typeof data.fx.eurUsd === 'number' && data.fx.eurUsd > 0.5 && data.fx.eurUsd < 2.0) baseline.fx.eurUsd = data.fx.eurUsd;
+      if (typeof data.fx.gbpUsd === 'number' && data.fx.gbpUsd > 0.5 && data.fx.gbpUsd < 2.5) baseline.fx.gbpUsd = data.fx.gbpUsd;
+      if (typeof data.fx.sp500 === 'number' && data.fx.sp500 > 1000) baseline.fx.sp500 = data.fx.sp500;
+      if (typeof data.fx.taiex === 'number' && data.fx.taiex > 5000) baseline.fx.taiex = data.fx.taiex;
+    }
 
     const u = data.usMacro || {};
     if (typeof u.effr === 'number') baseline.effr = u.effr * 100;
@@ -1339,22 +1308,34 @@ async function syncFromCloudAPI() {
     if (typeof u.unrate === 'number') baseline.unrate = u.unrate * 100;
     if (typeof u.wtiOil === 'number') baseline.wtiOil = u.wtiOil;
     if (typeof u.copperLb === 'number') baseline.copperLb = u.copperLb;
-    if (typeof u.walcl === 'number') baseline.walcl = u.walcl / 1000000;
-    if (typeof u.tga === 'number') baseline.tga = u.tga / 1000;
-    if (typeof u.onRrp === 'number') baseline.onRrp = u.onRrp;
-    if (typeof u.tradeBalance === 'number') baseline.tradeBalance = u.tradeBalance / 1000;
-    if (typeof u.swapLines === 'number') baseline.swapLines = u.swapLines;
+    // FRED 原始百萬美元換算為「億美元」(除以 100)
+    if (typeof u.walcl === 'number') baseline.walclYi = u.walcl / 100;
+    if (typeof u.tga === 'number') baseline.tgaYi = u.tga / 100;
+    // FRED 原始十億美元換算為「億美元」(乘以 10)
+    if (typeof u.onRrp === 'number') baseline.onRrpYi = u.onRrp * 10;
+    if (typeof u.tradeBalance === 'number') baseline.tradeBalanceYi = u.tradeBalance / 100;
+    if (typeof u.swapLines === 'number') baseline.swapLinesYi = u.swapLines / 100;
 
     const tw = data.twAndManual || {};
-    if (typeof tw.twSignalScore === 'number') baseline.twSignalScore = tw.twSignalScore;
-    if (typeof tw.twCpiYoY === 'number') baseline.twCpiYoY = tw.twCpiYoY * 100;
-    if (typeof tw.twCoreCpiYoY === 'number') baseline.twCoreCpiYoY = tw.twCoreCpiYoY * 100;
-    if (typeof tw.twFxReserves === 'number') baseline.twFxReserves = tw.twFxReserves;
-    if (typeof tw.usIsmPmi === 'number') baseline.ismPmi = tw.usIsmPmi;
-    if (typeof tw.goldPrice === 'number') baseline.goldPrice = tw.goldPrice;
+    if (typeof tw.twSignalScore === 'number' && tw.twSignalScore >= 9 && tw.twSignalScore <= 45) {
+      baseline.twSignalScore = tw.twSignalScore;
+    }
+    if (typeof tw.twCpiYoY === 'number' && tw.twCpiYoY < 0.2) baseline.twCpiYoY = tw.twCpiYoY * 100;
+    if (typeof tw.twCoreCpiYoY === 'number' && tw.twCoreCpiYoY < 0.2) baseline.twCoreCpiYoY = tw.twCoreCpiYoY * 100;
+    if (typeof tw.twFxReserves === 'number' && tw.twFxReserves > 1000) baseline.twFxReservesYi = tw.twFxReserves;
+
+    // ISM PMI 防呆校驗（防止舊版錯位把外匯存底 5770 寫入 PMI 欄位）
+    if (typeof tw.usIsmPmi === 'number') {
+      if (tw.usIsmPmi >= 20 && tw.usIsmPmi <= 80) {
+        baseline.ismPmi = tw.usIsmPmi;
+      } else if (tw.usIsmPmi > 1000) {
+        baseline.twFxReservesYi = tw.usIsmPmi;
+      }
+    }
+    if (typeof tw.goldPrice === 'number' && tw.goldPrice > 1000) baseline.goldPrice = tw.goldPrice;
 
     baseline.updatedAt = new Date().toLocaleString('zh-TW', { hour12: false });
-    localStorage.setItem('macro_baseline_v44', JSON.stringify(baseline));
+    localStorage.setItem('macro_baseline_v45', JSON.stringify(baseline));
 
     isSimMode = false;
     current = structuredClone(baseline);
@@ -1375,18 +1356,18 @@ function syncSlidersToCurrent() {
   document.getElementById('valCpi').textContent = current.cpiYoY.toFixed(2) + '%';
   document.getElementById('simDgs10').value = current.dgs10;
   document.getElementById('valDgs10').textContent = current.dgs10.toFixed(2) + '%';
+  document.getElementById('simDgs2').value = current.dgs2;
+  document.getElementById('valDgs2').textContent = current.dgs2.toFixed(2) + '%';
   document.getElementById('simCopper').value = current.copperLb;
   document.getElementById('valCopper').textContent = '$' + current.copperLb.toFixed(2);
-  document.getElementById('simOil').value = current.wtiOil;
-  document.getElementById('valOil').textContent = '$' + current.wtiOil.toFixed(2);
   document.getElementById('simGold').value = current.goldPrice;
   document.getElementById('valGold').textContent = '$' + current.goldPrice.toLocaleString();
+  document.getElementById('simOrders').value = current.ismOrders;
+  document.getElementById('valOrders').textContent = current.ismOrders.toFixed(1);
   document.getElementById('simHy').value = current.hySpread;
   document.getElementById('valHy').textContent = current.hySpread.toFixed(2) + '%';
-  document.getElementById('simSwap').value = current.swapLines;
-  document.getElementById('valSwap').textContent = '$' + current.swapLines.toLocaleString() + 'M';
-  document.getElementById('simTga').value = current.tga;
-  document.getElementById('valTga').textContent = '$' + Math.round(current.tga);
+  document.getElementById('simTga').value = current.tgaYi;
+  document.getElementById('valTga').textContent = formatChineseUnit(current.tgaYi);
 }
 
 function closeAllModals() {
@@ -1431,6 +1412,7 @@ document.addEventListener('click', (e) => {
     if (activeCalibrateKey) {
       calBox.style.display = 'block';
       saveBtn.style.display = 'inline-flex';
+      document.getElementById('modalCalLabel').textContent = `手動覆寫基準數值：${item.calLabel || ''}`;
       document.getElementById('modalValInput').value = current[activeCalibrateKey];
     } else {
       calBox.style.display = 'none';
@@ -1446,14 +1428,15 @@ document.addEventListener('click', (e) => {
     isSimMode = true;
     const p = presetBtn.dataset.preset;
     if (p === 'stagflation') {
-      current.realGdp = 0.80; current.cpiYoY = 3.90; current.wtiOil = 102; current.copperLb = 4.60;
-      showToast('已套用「劇本 C：停滯性通膨」：減碼無定價權製造業，增持美元現金與黃金');
+      current.realGdp = 0.80; current.cpiYoY = 3.90; current.copperLb = 4.30;
+      current.ismOrders = 46.5; current.twSignalScore = 31;
+      showToast('已套用「過熱轉停滯性通膨」劇本：建議拉高現金部位');
     } else if (p === 'crunch') {
-      current.hySpread = 5.80; current.swapLines = 45000; current.copperLb = 3.90; current.wtiOil = 58; current.tga = 1250;
-      showToast('🚨 已套用「劇本 D：離岸美元荒＋銅油雙殺」：三道風控防火牆全亮紅燈！');
+      current.hySpread = 5.80; current.tgaYi = 12500; current.dgs10 = 5.45;
+      showToast('已套用「信貸緊縮＋TGA抽水潮」劇本');
     } else if (p === 'goldilocks') {
-      current.realGdp = 2.80; current.cpiYoY = 2.10; current.dgs10 = 3.85; current.wtiOil = 68; current.copperLb = 6.10; current.swapLines = 100;
-      showToast('🌤️ 已套用「劇本 B：良性降通膨軟著陸」：高成長科技股、BTC 與長天期美債全面順風');
+      current.realGdp = 2.80; current.cpiYoY = 2.10; current.dgs10 = 3.85; current.dgs2 = 3.50;
+      showToast('已套用「良性降通膨軟著陸」劇本');
     }
     syncSlidersToCurrent();
     renderAll();
@@ -1474,7 +1457,7 @@ document.addEventListener('click', (e) => {
     current = structuredClone(baseline);
     syncSlidersToCurrent();
     renderAll();
-    showToast('↺ 已退出推演並 100% 還原當下真實數據');
+    showToast('↺ 已退出推演並還原當下真實數據');
   } else if (act === 'open-api-config') {
     document.getElementById('gasUrlInput').value = localStorage.getItem('macro_gas_url') || DEFAULT_GAS_URL;
     document.getElementById('overlay').classList.add('active');
@@ -1493,7 +1476,7 @@ document.addEventListener('click', (e) => {
     if (activeCalibrateKey && !isNaN(num)) {
       baseline[activeCalibrateKey] = num;
       current[activeCalibrateKey] = num;
-      localStorage.setItem('macro_baseline_v44', JSON.stringify(baseline));
+      localStorage.setItem('macro_baseline_v45', JSON.stringify(baseline));
       renderAll();
       showToast('✅ 已更新並儲存最新校準基準值');
     }
@@ -1516,7 +1499,7 @@ document.addEventListener('click', (e) => {
       insight: document.getElementById('newInsight').value.trim() || '已記錄至戰情室。',
       links: []
     });
-    localStorage.setItem('macro_custom_cards_v44', JSON.stringify(customCards));
+    localStorage.setItem('macro_custom_cards_v45', JSON.stringify(customCards));
     renderAll();
     closeAllModals();
     showToast('✅ 已成功新增課程筆記卡片！');
@@ -1526,18 +1509,18 @@ document.addEventListener('click', (e) => {
 });
 
 // Slider Listeners
-['simGdp', 'simCpi', 'simDgs10', 'simCopper', 'simOil', 'simGold', 'simHy', 'simSwap', 'simTga'].forEach(id => {
+['simGdp', 'simCpi', 'simDgs10', 'simDgs2', 'simCopper', 'simGold', 'simOrders', 'simHy', 'simTga'].forEach(id => {
   document.getElementById(id).addEventListener('input', () => {
     isSimMode = true;
     current.realGdp = parseFloat(document.getElementById('simGdp').value);
     current.cpiYoY = parseFloat(document.getElementById('simCpi').value);
     current.dgs10 = parseFloat(document.getElementById('simDgs10').value);
+    current.dgs2 = parseFloat(document.getElementById('simDgs2').value);
     current.copperLb = parseFloat(document.getElementById('simCopper').value);
-    current.wtiOil = parseFloat(document.getElementById('simOil').value);
     current.goldPrice = parseFloat(document.getElementById('simGold').value);
+    current.ismOrders = parseFloat(document.getElementById('simOrders').value);
     current.hySpread = parseFloat(document.getElementById('simHy').value);
-    current.swapLines = parseFloat(document.getElementById('simSwap').value);
-    current.tga = parseFloat(document.getElementById('simTga').value);
+    current.tgaYi = parseFloat(document.getElementById('simTga').value);
     syncSlidersToCurrent();
     renderAll();
   });
